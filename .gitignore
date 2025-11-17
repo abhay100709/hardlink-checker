@@ -1,0 +1,22 @@
+# Compiled binaries
+hardlink_checker
+*.o
+*.out
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.exe
+*.a
+*.so
+*.dylib
+
